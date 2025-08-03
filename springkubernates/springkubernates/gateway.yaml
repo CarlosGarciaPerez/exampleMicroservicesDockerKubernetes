@@ -1,0 +1,38 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mcsvgateway
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      role: mcsvgateway
+  template:
+    metadata:
+      labels:
+        role: mcsvgateway
+    spec:
+      containers:
+        - name: mcsvgateway
+          image: devcgarcia/gateway:latest
+          ports:
+            - containerPort: 8090
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: mcsvgateway
+spec:
+  type: LoadBalancer
+  ports:
+    - protocol: TCP
+      port: 8090
+      targetPort: 8090
+  selector:
+    role: mcsvgateway
+
+
+
+
+
+

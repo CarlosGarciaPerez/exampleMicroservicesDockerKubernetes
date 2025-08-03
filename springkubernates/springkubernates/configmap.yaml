@@ -1,0 +1,41 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: mcsvusuarios
+data:
+  port: "8001"
+  db_host: "mysql8:3306"
+  database: mcsvusuarios
+#  username: root
+#  password: "sasa"
+  curso_url: "mcsvcursos:8002"
+  application.yaml: |-
+    config:
+      texto: Configurando ambiente por defecto
+    ---
+    spring:
+      config:
+        activate:
+          on-profile: dev
+    config:
+      texto: Configurando ambiente de desarrollo
+    ---
+    spring:
+      config:
+        activate:
+          on-profile: prod
+    config:
+      texto: Configurando ambiente de produccion
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: mcsvcursos
+data:
+  port: "8002"
+  db_host: "postgres14:5432"
+  database: mcsvcursos
+#  username: postgres
+#  password: "sasa"
+  usuario_url: "mcsvusuarios:8001"
+

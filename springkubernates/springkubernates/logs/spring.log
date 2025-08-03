@@ -1,0 +1,50 @@
+2025-07-07T18:59:50.888Z  INFO 1 --- [mcsvusuarios] [main] d.m.com.McsvusuariosApplication          : Starting McsvusuariosApplication v0.0.1-SNAPSHOT using Java 17.0.15 with PID 1 (/app/mcsvusuarios-0.0.1-SNAPSHOT.jar started by root in /app)
+2025-07-07T18:59:50.950Z  INFO 1 --- [mcsvusuarios] [main] d.m.com.McsvusuariosApplication          : No active profile set, falling back to 1 default profile: "default"
+2025-07-07T19:00:12.418Z TRACE 1 --- [mcsvusuarios] [main] .o.FeignCircuitBreakerDisabledConditions : Condition FeignCircuitBreakerDisabledConditions on org.springframework.cloud.openfeign.FeignAutoConfiguration$DefaultFeignTargeterConfiguration matched due to AnyNestedCondition 1 matched 1 did not; NestedCondition on FeignCircuitBreakerDisabledConditions.CircuitBreakerDisabled @ConditionalOnProperty (spring.cloud.openfeign.circuitbreaker.enabled=false) matched; NestedCondition on FeignCircuitBreakerDisabledConditions.CircuitBreakerClassMissing @ConditionalOnMissingClass found unwanted class 'org.springframework.cloud.client.circuitbreaker.CircuitBreaker'
+2025-07-07T19:00:12.749Z TRACE 1 --- [mcsvusuarios] [main] o.s.c.openfeign.FeignClientsRegistrar$1  : Scanning URL [jar:nested:/app/mcsvusuarios-0.0.1-SNAPSHOT.jar/!BOOT-INF/classes/!/devcargacia/mcsvusuarios/com/McsvusuariosApplication.class]
+2025-07-07T19:00:12.751Z TRACE 1 --- [mcsvusuarios] [main] o.s.c.openfeign.FeignClientsRegistrar$1  : Ignored because not matching any filter: URL [jar:nested:/app/mcsvusuarios-0.0.1-SNAPSHOT.jar/!BOOT-INF/classes/!/devcargacia/mcsvusuarios/com/McsvusuariosApplication.class]
+2025-07-07T19:00:12.751Z TRACE 1 --- [mcsvusuarios] [main] o.s.c.openfeign.FeignClientsRegistrar$1  : Scanning URL [jar:nested:/app/mcsvusuarios-0.0.1-SNAPSHOT.jar/!BOOT-INF/classes/!/devcargacia/mcsvusuarios/com/clients/ICursoClienteRest.class]
+2025-07-07T19:00:12.752Z DEBUG 1 --- [mcsvusuarios] [main] o.s.c.openfeign.FeignClientsRegistrar$1  : Identified candidate component class: URL [jar:nested:/app/mcsvusuarios-0.0.1-SNAPSHOT.jar/!BOOT-INF/classes/!/devcargacia/mcsvusuarios/com/clients/ICursoClienteRest.class]
+2025-07-07T19:00:12.753Z TRACE 1 --- [mcsvusuarios] [main] o.s.c.openfeign.FeignClientsRegistrar$1  : Scanning URL [jar:nested:/app/mcsvusuarios-0.0.1-SNAPSHOT.jar/!BOOT-INF/classes/!/devcargacia/mcsvusuarios/com/controllers/UsuarioController.class]
+2025-07-07T19:00:12.804Z TRACE 1 --- [mcsvusuarios] [main] o.s.c.openfeign.FeignClientsRegistrar$1  : Ignored because not matching any filter: URL [jar:nested:/app/mcsvusuarios-0.0.1-SNAPSHOT.jar/!BOOT-INF/classes/!/devcargacia/mcsvusuarios/com/controllers/UsuarioController.class]
+2025-07-07T19:00:12.805Z TRACE 1 --- [mcsvusuarios] [main] o.s.c.openfeign.FeignClientsRegistrar$1  : Scanning URL [jar:nested:/app/mcsvusuarios-0.0.1-SNAPSHOT.jar/!BOOT-INF/classes/!/devcargacia/mcsvusuarios/com/entity/Usuario.class]
+2025-07-07T19:00:12.806Z TRACE 1 --- [mcsvusuarios] [main] o.s.c.openfeign.FeignClientsRegistrar$1  : Ignored because not matching any filter: URL [jar:nested:/app/mcsvusuarios-0.0.1-SNAPSHOT.jar/!BOOT-INF/classes/!/devcargacia/mcsvusuarios/com/entity/Usuario.class]
+2025-07-07T19:00:12.807Z TRACE 1 --- [mcsvusuarios] [main] o.s.c.openfeign.FeignClientsRegistrar$1  : Scanning URL [jar:nested:/app/mcsvusuarios-0.0.1-SNAPSHOT.jar/!BOOT-INF/classes/!/devcargacia/mcsvusuarios/com/repositories/IUsuarioRepository.class]
+2025-07-07T19:00:12.808Z TRACE 1 --- [mcsvusuarios] [main] o.s.c.openfeign.FeignClientsRegistrar$1  : Ignored because not matching any filter: URL [jar:nested:/app/mcsvusuarios-0.0.1-SNAPSHOT.jar/!BOOT-INF/classes/!/devcargacia/mcsvusuarios/com/repositories/IUsuarioRepository.class]
+2025-07-07T19:00:12.837Z TRACE 1 --- [mcsvusuarios] [main] o.s.c.openfeign.FeignClientsRegistrar$1  : Scanning URL [jar:nested:/app/mcsvusuarios-0.0.1-SNAPSHOT.jar/!BOOT-INF/classes/!/devcargacia/mcsvusuarios/com/services/IUsuarioService.class]
+2025-07-07T19:00:12.839Z TRACE 1 --- [mcsvusuarios] [main] o.s.c.openfeign.FeignClientsRegistrar$1  : Ignored because not matching any filter: URL [jar:nested:/app/mcsvusuarios-0.0.1-SNAPSHOT.jar/!BOOT-INF/classes/!/devcargacia/mcsvusuarios/com/services/IUsuarioService.class]
+2025-07-07T19:00:12.840Z TRACE 1 --- [mcsvusuarios] [main] o.s.c.openfeign.FeignClientsRegistrar$1  : Scanning URL [jar:nested:/app/mcsvusuarios-0.0.1-SNAPSHOT.jar/!BOOT-INF/classes/!/devcargacia/mcsvusuarios/com/services/UsuarioServiceImpl.class]
+2025-07-07T19:00:12.841Z TRACE 1 --- [mcsvusuarios] [main] o.s.c.openfeign.FeignClientsRegistrar$1  : Ignored because not matching any filter: URL [jar:nested:/app/mcsvusuarios-0.0.1-SNAPSHOT.jar/!BOOT-INF/classes/!/devcargacia/mcsvusuarios/com/services/UsuarioServiceImpl.class]
+2025-07-07T19:00:16.927Z  INFO 1 --- [mcsvusuarios] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-07T19:00:19.559Z  INFO 1 --- [mcsvusuarios] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 2547 ms. Found 1 JPA repository interface.
+2025-07-07T19:00:29.916Z  INFO 1 --- [mcsvusuarios] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=cdd0d1e2-0bec-3efb-8a6e-dd41c6f391fe
+2025-07-07T19:00:39.223Z  INFO 1 --- [mcsvusuarios] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8001 (http)
+2025-07-07T19:00:39.401Z  INFO 1 --- [mcsvusuarios] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-07-07T19:00:39.410Z  INFO 1 --- [mcsvusuarios] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+2025-07-07T19:00:39.767Z  INFO 1 --- [mcsvusuarios] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-07-07T19:00:39.769Z  INFO 1 --- [mcsvusuarios] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 47896 ms
+2025-07-07T19:00:42.494Z  INFO 1 --- [mcsvusuarios] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-07-07T19:00:52.105Z  INFO 1 --- [mcsvusuarios] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7fdd43cd
+2025-07-07T19:00:52.120Z  INFO 1 --- [mcsvusuarios] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-07-07T19:00:53.725Z  INFO 1 --- [mcsvusuarios] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-07T19:00:54.396Z  INFO 1 --- [mcsvusuarios] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.18.Final
+2025-07-07T19:00:54.789Z  INFO 1 --- [mcsvusuarios] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-07-07T19:00:58.816Z  INFO 1 --- [mcsvusuarios] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-07-07T19:00:59.284Z  WARN 1 --- [mcsvusuarios] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-07-07T19:00:59.300Z  WARN 1 --- [mcsvusuarios] [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-07-07T19:00:59.485Z  INFO 1 --- [mcsvusuarios] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-07-07T19:01:15.233Z  INFO 1 --- [mcsvusuarios] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-07-07T19:01:16.105Z  INFO 1 --- [mcsvusuarios] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-07T19:01:19.348Z  INFO 1 --- [mcsvusuarios] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-07-07T19:01:35.274Z DEBUG 1 --- [mcsvusuarios] [main] o.s.c.openfeign.FeignClientFactoryBean   : Creating a FeignClientFactoryBean.
+2025-07-07T19:01:35.907Z TRACE 1 --- [mcsvusuarios] [main] .o.FeignCircuitBreakerDisabledConditions : Condition FeignCircuitBreakerDisabledConditions on org.springframework.cloud.openfeign.FeignClientsConfiguration$DefaultFeignBuilderConfiguration matched due to AnyNestedCondition 1 matched 1 did not; NestedCondition on FeignCircuitBreakerDisabledConditions.CircuitBreakerDisabled @ConditionalOnProperty (spring.cloud.openfeign.circuitbreaker.enabled=false) matched; NestedCondition on FeignCircuitBreakerDisabledConditions.CircuitBreakerClassMissing @ConditionalOnMissingClass found unwanted class 'org.springframework.cloud.client.circuitbreaker.CircuitBreaker'
+2025-07-07T19:01:37.600Z  WARN 1 --- [mcsvusuarios] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-07-07T19:01:50.898Z  INFO 1 --- [mcsvusuarios] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8001 (http) with context path '/'
+2025-07-07T19:01:51.243Z  INFO 1 --- [mcsvusuarios] [main] d.m.com.McsvusuariosApplication          : Started McsvusuariosApplication in 135.866 seconds (process running for 162.359)

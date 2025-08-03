@@ -1,0 +1,47 @@
+services:
+  postgres14:
+    container_name: postgres14
+    image : postgres:14-alpine
+    ports:
+      - "5532:5432"
+    environment:
+      POSTGRES_PASSWORD: sasa
+      POSTGRES_DB: mcsvcursos
+    volumes:
+      - data-postgres:/var/lib/postgresql/data
+    restart: always
+    networks:
+      - spring
+  mcsvcursos:
+    container_name: mcsvcursos
+    image: devcgarcia/cursos:latest
+#    build:
+#      context: ./
+#      dockerfile: ./mcsvcursos/Dockerfile
+    ports:
+      - "8002:8002"
+    environment:
+      PORT: 8002
+      DB_HOST: postgres14:5432
+      DB_DATABSE: mcsvcursos
+      DB_USERNAME: postgres
+      DB_PASSWORD: sasa
+      USUARIOS_URL: ec2-184-73-150-179.compute-1.amazonaws.com:8001
+    networks:
+      - spring
+    depends_on:
+      - postgres14
+      - mcsvusuarios
+    restart: always
+
+volumes:
+  data-postgres:
+    name: data-postgres
+
+networks:
+  spring:
+    name: spring
+
+
+
+
